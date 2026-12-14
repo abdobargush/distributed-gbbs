@@ -19,144 +19,224 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 2833 >>
+<< /Length 2981 >>
 stream
-BT /F2 17 Tf 0 0 0 rg 1 0 0 1 54 727 Tm (Assignment 1: Randomized Maximal Independent Set) Tj ET
-BT /F2 12 Tf 0 0 0 rg 1 0 0 1 54 694 Tm (Local state and communication) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 671 Tm (The two phases in algorithm.h are ANNOUNCE_PRIORITY and RESOLVE_ROUND. A vertex keeps) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 656 Tm (its current phase, MIS status, priority, and random generator state. It learns about its) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 641 Tm (neighbors through the messages delivered by the simulator.) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 616 Tm (In ANNOUNCE_PRIORITY, a vertex first checks its inbox for JOINED_MIS. If a neighbor sent) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 601 Tm (that message, the vertex marks itself NOT_IN_MIS and stops. Otherwise it draws a) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 586 Tm (priority and sends it to every neighbor.) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 561 Tm (The priorities arrive in RESOLVE_ROUND. A vertex joins if its \(priority, ID\) pair is) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 546 Tm (smaller than every pair it received. It broadcasts JOINED_MIS before stopping. A vertex) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 531 Tm (that loses goes back to ANNOUNCE_PRIORITY, where it checks for winners before drawing) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 516 Tm (again.) Tj ET
-BT /F2 12 Tf 0 0 0 rg 1 0 0 1 54 491 Tm (Independence and maximality) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 468 Tm (Suppose two adjacent vertices compete in the same round. Both receive the other's) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 453 Tm (priority, so the one with the larger pair cannot join. If one wins in an earlier round,) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 438 Tm (its notification makes the other stop before it can enter another competition.) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 413 Tm (Every vertex marked NOT_IN_MIS received a message from a neighbor that joined. So once) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 398 Tm (the algorithm finishes, every vertex outside the set has a neighbor inside it. Together) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 383 Tm (with independence, this gives maximality.) Tj ET
-BT /F2 12 Tf 0 0 0 rg 1 0 0 1 54 358 Tm (Termination) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 335 Tm (In any nonempty competition, the vertex with the smallest pair among all participants) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 320 Tm (wins. At least one vertex therefore stops in each competition, regardless of the seed.) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 305 Tm (There can be at most n competitions, followed by one round to receive any remaining) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 290 Tm (notifications. The simulator can stop earlier if its round limit is too low.) Tj ET
-BT /F1 10 Tf 0 0 0 rg 1 0 0 1 303 36 Tm (1) Tj ET
+BT /F2 17 Tf 0 g 1 0 0 1 54 727 Tm (Randomized Maximal Independent Set) Tj ET
+BT /F2 12 Tf 0 g 1 0 0 1 54 692 Tm (Local state and communication) Tj ET
+BT 0 g 1 0 0 1 54 673 Tm /F1 11 Tf (The two phases in ) Tj /F3 9.5 Tf (algorithm.h) Tj /F1 11 Tf ( are ) Tj /F3 9.5 Tf (ANNOUNCE_PRIORITY) Tj /F1 11 Tf ( and ) Tj /F3 9.5 Tf (RESOLVE_ROUND) Tj /F1 11 Tf (. A vertex keeps its) Tj ET
+BT 0 g 1 0 0 1 54 658 Tm /F1 11 Tf (current phase, MIS status, priority, and random generator state. It learns about its neighbors) Tj ET
+BT 0 g 1 0 0 1 54 643 Tm /F1 11 Tf (through the messages delivered by the simulator.) Tj ET
+BT 0 g 1 0 0 1 54 616 Tm /F1 11 Tf (In ) Tj /F3 9.5 Tf (ANNOUNCE_PRIORITY) Tj /F1 11 Tf (, a vertex first checks its inbox for ) Tj /F3 9.5 Tf (JOINED_MIS) Tj /F1 11 Tf (. If a neighbor sent that) Tj ET
+BT 0 g 1 0 0 1 54 601 Tm /F1 11 Tf (message, the vertex marks itself ) Tj /F3 9.5 Tf (NOT_IN_MIS) Tj /F1 11 Tf ( and stops. Otherwise it draws a priority and sends) Tj ET
+BT 0 g 1 0 0 1 54 586 Tm /F1 11 Tf (it to every neighbor.) Tj ET
+BT 0 g 1 0 0 1 54 559 Tm /F1 11 Tf (The priorities arrive in ) Tj /F3 9.5 Tf (RESOLVE_ROUND) Tj /F1 11 Tf (. A vertex joins if its \(priority, ID\) pair is smaller) Tj ET
+BT 0 g 1 0 0 1 54 544 Tm /F1 11 Tf (than every pair it received. It broadcasts ) Tj /F3 9.5 Tf (JOINED_MIS) Tj /F1 11 Tf ( before stopping. A vertex that loses) Tj ET
+BT 0 g 1 0 0 1 54 529 Tm /F1 11 Tf (goes back to ) Tj /F3 9.5 Tf (ANNOUNCE_PRIORITY) Tj /F1 11 Tf (, where it checks for winners before drawing again.) Tj ET
+BT /F2 12 Tf 0 g 1 0 0 1 54 502 Tm (Independence and maximality) Tj ET
+BT 0 g 1 0 0 1 54 483 Tm /F1 11 Tf (Suppose two adjacent vertices compete in the same round. Both receive the other's priority, so) Tj ET
+BT 0 g 1 0 0 1 54 468 Tm /F1 11 Tf (the one with the larger pair cannot join. If one wins in an earlier round, its notification) Tj ET
+BT 0 g 1 0 0 1 54 453 Tm /F1 11 Tf (makes the other stop before it can enter another competition.) Tj ET
+BT 0 g 1 0 0 1 54 426 Tm /F1 11 Tf (Every vertex marked ) Tj /F3 9.5 Tf (NOT_IN_MIS) Tj /F1 11 Tf ( received a message from a neighbor that joined. So once the) Tj ET
+BT 0 g 1 0 0 1 54 411 Tm /F1 11 Tf (algorithm finishes, every vertex outside the set has a neighbor inside it. Together with) Tj ET
+BT 0 g 1 0 0 1 54 396 Tm /F1 11 Tf (independence, this gives maximality.) Tj ET
+BT /F2 12 Tf 0 g 1 0 0 1 54 369 Tm (Termination) Tj ET
+BT 0 g 1 0 0 1 54 350 Tm /F1 11 Tf (In any nonempty competition, the vertex with the smallest pair among all participants wins. At) Tj ET
+BT 0 g 1 0 0 1 54 335 Tm /F1 11 Tf (least one vertex therefore stops in each competition, regardless of the seed. There can be at) Tj ET
+BT 0 g 1 0 0 1 54 320 Tm /F1 11 Tf (most n competitions, followed by one round to receive any remaining notifications. The) Tj ET
+BT 0 g 1 0 0 1 54 305 Tm /F1 11 Tf (simulator can stop earlier if its round limit is too low.) Tj ET
+BT /F1 10 Tf 0 g 1 0 0 1 303 36 Tm (1) Tj ET
 endstream
 endobj
 8 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3028 >>
+<< /Length 2891 >>
 stream
-BT /F2 17 Tf 0 0 0 rg 1 0 0 1 54 727 Tm (Randomization and complexity) Tj ET
-BT /F2 12 Tf 0 0 0 rg 1 0 0 1 54 694 Tm (Randomization) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 671 Tm (Each vertex has its own std::mt19937_64 generator from the C++ standard library. On its) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 656 Tm (first turn, it seeds the generator with the XOR of the base seed and its vertex ID. It) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 641 Tm (calls the generator once per competition to draw an unsigned 64-bit priority.) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 616 Tm (MIS_SEED sets the base seed and defaults to 1. Set it before launching the program. With) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 601 Tm (the same seed and vertex IDs, fresh simulator runs draw the same priorities. If two) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 586 Tm (priorities tie, the lower vertex ID wins. The receiver gets that ID from the envelope.) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 561 Tm (The lecture algorithm draws independent uniform values from [0, 1\). The implementation) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 546 Tm (uses a discrete range of 2^64 values. Two independent draws from that range would tie) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 531 Tm (with probability 2^-64. The pseudorandom streams come from a shared base seed, so the) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 516 Tm (ideal independence assumption is an approximation here.) Tj ET
-BT /F2 12 Tf 0 0 0 rg 1 0 0 1 54 491 Tm (Synchronous rounds) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 468 Tm (Each competition takes two rounds. With at most n competitions and one final) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 453 Tm (notification round, the deterministic bound is 2n + 1 rounds for a nonempty graph. The) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 438 Tm (lecture algorithm gives O\(log n\) rounds with high probability when priorities are fresh,) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 423 Tm (independent uniform draws.) Tj ET
-BT /F2 12 Tf 0 0 0 rg 1 0 0 1 54 398 Tm (Message size and CONGEST) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 375 Tm (message_bits\(\) counts 65 bits for a priority \(one type bit and 64 value bits\) and one) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 360 Tm (bit for JOINED_MIS. Each vertex sends at most one message per neighbor in a round. The) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 345 Tm (simulator counts payload bits, excluding the sender and recipient IDs and transport) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 330 Tm (overhead.) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 305 Tm (The 64-bit width is fixed and is allowed by the assignment. To analyze the ideal) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 290 Tm (algorithm in CONGEST for arbitrary n, one can use a polynomial-size priority range. That) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 275 Tm (uses O\(log n\) bits and lets the collision probability decrease as the range grows with) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 260 Tm (n.) Tj ET
-BT /F1 10 Tf 0 0 0 rg 1 0 0 1 303 36 Tm (2) Tj ET
+BT /F2 17 Tf 0 g 1 0 0 1 54 727 Tm (Randomization and complexity) Tj ET
+BT /F2 12 Tf 0 g 1 0 0 1 54 692 Tm (Randomization) Tj ET
+BT 0 g 1 0 0 1 54 673 Tm /F1 11 Tf (Each vertex has its own ) Tj /F3 9.5 Tf (std::mt19937_64) Tj /F1 11 Tf ( generator from the C++ standard library. On its first) Tj ET
+BT 0 g 1 0 0 1 54 658 Tm /F1 11 Tf (turn, it seeds the generator with the XOR of the base seed and its vertex ID. It calls the) Tj ET
+BT 0 g 1 0 0 1 54 643 Tm /F1 11 Tf (generator once per competition to draw an unsigned 64-bit priority.) Tj ET
+BT 0 g 1 0 0 1 54 616 Tm /F3 9.5 Tf (MIS_SEED) Tj /F1 11 Tf ( sets the base seed and defaults to 1. Set it before launching the program. With the) Tj ET
+BT 0 g 1 0 0 1 54 601 Tm /F1 11 Tf (same seed and vertex IDs, fresh simulator runs draw the same priorities. If two priorities) Tj ET
+BT 0 g 1 0 0 1 54 586 Tm /F1 11 Tf (tie, the lower vertex ID wins. The receiver gets that ID from the envelope.) Tj ET
+BT 0 g 1 0 0 1 54 559 Tm /F1 11 Tf (The lecture algorithm draws independent uniform values from [0, 1\). The implementation uses a) Tj ET
+BT 0 g 1 0 0 1 54 544 Tm /F1 11 Tf (discrete range of 2^64 values. Two independent draws from that range would tie with) Tj ET
+BT 0 g 1 0 0 1 54 529 Tm /F1 11 Tf (probability 2^-64. The pseudorandom streams come from a shared base seed, so the ideal) Tj ET
+BT 0 g 1 0 0 1 54 514 Tm /F1 11 Tf (independence assumption is an approximation here.) Tj ET
+BT /F2 12 Tf 0 g 1 0 0 1 54 487 Tm (Synchronous rounds) Tj ET
+BT 0 g 1 0 0 1 54 468 Tm /F1 11 Tf (Each competition takes two rounds. With at most n competitions and one final notification) Tj ET
+BT 0 g 1 0 0 1 54 453 Tm /F1 11 Tf (round, the deterministic bound is 2n + 1 rounds for a nonempty graph. The lecture algorithm) Tj ET
+BT 0 g 1 0 0 1 54 438 Tm /F1 11 Tf (gives O\(log n\) rounds with high probability when priorities are fresh, independent uniform) Tj ET
+BT 0 g 1 0 0 1 54 423 Tm /F1 11 Tf (draws.) Tj ET
+BT /F2 12 Tf 0 g 1 0 0 1 54 396 Tm (Message size and CONGEST) Tj ET
+BT 0 g 1 0 0 1 54 377 Tm /F3 9.5 Tf (message_bits\(\)) Tj /F1 11 Tf ( counts 65 bits for a priority \(one type bit and 64 value bits\) and one bit for) Tj ET
+BT 0 g 1 0 0 1 54 362 Tm /F3 9.5 Tf (JOINED_MIS) Tj /F1 11 Tf (. Each vertex sends at most one message per neighbor in a round. The simulator) Tj ET
+BT 0 g 1 0 0 1 54 347 Tm /F1 11 Tf (counts payload bits, excluding the sender and recipient IDs and transport overhead.) Tj ET
+BT 0 g 1 0 0 1 54 320 Tm /F1 11 Tf (The 64-bit width is fixed and is allowed by the assignment. To analyze the ideal algorithm in) Tj ET
+BT 0 g 1 0 0 1 54 305 Tm /F1 11 Tf (CONGEST for arbitrary n, one can use a polynomial-size priority range. That uses O\(log n\) bits) Tj ET
+BT 0 g 1 0 0 1 54 290 Tm /F1 11 Tf (and lets the collision probability decrease as the range grows with n.) Tj ET
+BT /F1 10 Tf 0 g 1 0 0 1 303 36 Tm (2) Tj ET
 endstream
 endobj
 10 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 4929 >>
+<< /Length 8487 >>
 stream
-BT /F2 17 Tf 0 0 0 rg 1 0 0 1 54 727 Tm (Experiments) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 694 Tm (The experiments used eight supplied graphs and four seeds. The supplied verifier checked) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 679 Tm (termination, independence, and maximality in every run. Repeating each configuration in) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 664 Tm (a fresh process gave the same statistics. Each cell below shows MIS size / rounds /) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 649 Tm (total payload bits.) Tj ET
-BT /F2 10 Tf 0 0 0 rg 1 0 0 1 54 624 Tm (Graph) Tj ET
-BT /F2 10 Tf 0 0 0 rg 1 0 0 1 184 624 Tm (Seed 0) Tj ET
-BT /F2 10 Tf 0 0 0 rg 1 0 0 1 277 624 Tm (Seed 1) Tj ET
-BT /F2 10 Tf 0 0 0 rg 1 0 0 1 370 624 Tm (Seed 42) Tj ET
-BT /F2 10 Tf 0 0 0 rg 1 0 0 1 463 624 Tm (Seed MAX) Tj ET
-0 0 0 RG 0.35 w 54 616 m 558 616 l S
-BT /F3 9 Tf 0 0 0 rg 1 0 0 1 54 599 Tm (bipartite_20_20) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 184 599 Tm (20/4/77100) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 277 599 Tm (20/4/77100) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 370 599 Tm (20/4/77100) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 463 599 Tm (20/4/77100) Tj ET
-BT /F3 9 Tf 0 0 0 rg 1 0 0 1 54 581 Tm (complete_50) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 184 581 Tm (1/3/159299) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 277 581 Tm (1/3/159299) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 370 581 Tm (1/3/159299) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 463 581 Tm (1/3/159299) Tj ET
-BT /F3 9 Tf 0 0 0 rg 1 0 0 1 54 563 Tm (cycle_100) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 184 563 Tm (41/5/14902) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 277 563 Tm (42/5/14384) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 370 563 Tm (40/5/14120) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 463 563 Tm (45/5/15820) Tj ET
-BT /F3 9 Tf 0 0 0 rg 1 0 0 1 54 545 Tm (edge_2) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 184 545 Tm (1/3/131) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 277 545 Tm (1/3/131) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 370 545 Tm (1/3/131) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 463 545 Tm (1/3/131) Tj ET
-BT /F3 9 Tf 0 0 0 rg 1 0 0 1 54 527 Tm (empty_100) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 184 527 Tm (100/2/0) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 277 527 Tm (100/2/0) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 370 527 Tm (100/2/0) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 463 527 Tm (100/2/0) Tj ET
-BT /F3 9 Tf 0 0 0 rg 1 0 0 1 54 509 Tm (path_100) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 184 509 Tm (41/5/14511) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 277 509 Tm (43/5/14319) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 370 509 Tm (40/5/13990) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 463 509 Tm (45/5/15753) Tj ET
-BT /F3 9 Tf 0 0 0 rg 1 0 0 1 54 491 Tm (random_100) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 184 491 Tm (22/7/89436) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 277 491 Tm (24/6/81409) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 370 491 Tm (22/6/94583) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 463 491 Tm (23/6/78460) Tj ET
-BT /F3 9 Tf 0 0 0 rg 1 0 0 1 54 473 Tm (star_100) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 184 473 Tm (99/4/18559) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 277 473 Tm (99/4/18819) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 370 473 Tm (99/4/14399) Tj ET
-BT /F3 8.5 Tf 0 0 0 rg 1 0 0 1 463 473 Tm (99/4/19274) Tj ET
-0 0 0 RG 0.35 w 54 460 m 558 460 l S
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 442 Tm (MAX is 18446744073709551615. On graphs with edges, both the largest message and the) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 427 Tm (largest per-edge payload in one direction in one round were 65 bits. On empty_100, both) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 412 Tm (were zero.) Tj ET
-BT /F2 12 Tf 0 0 0 rg 1 0 0 1 54 387 Tm (Observations) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 364 Tm (All settings finished in 2 to 7 rounds. On empty_100, every vertex joined in the first) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 349 Tm (resolution round and sent zero bits. On complete_50, one vertex won and everyone else) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 334 Tm (stopped after receiving its notification. Different seeds can produce different maximal) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 319 Tm (independent sets. These graphs are too small to test the asymptotic round bound.) Tj ET
-BT /F2 12 Tf 0 0 0 rg 1 0 0 1 54 294 Tm (Reproduction) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 271 Tm (Run from the repository root and substitute the seed and graph from the table. The) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 256 Tm (measurements used an optimized Apple Clang C++20 build on macOS ARM64 with four Parlay) Tj ET
-BT /F1 11 Tf 0 0 0 rg 1 0 0 1 54 241 Tm (workers.) Tj ET
-BT /F3 9.5 Tf 0 0 0 rg 1 0 0 1 54 216 Tm (bazel build //assignment1:mis) Tj ET
-BT /F3 9.5 Tf 0 0 0 rg 1 0 0 1 54 202 Tm (MIS_SEED=42 MIS_MAX_ROUNDS=10000 PARLAY_NUM_THREADS=4 \\) Tj ET
-BT /F3 9.5 Tf 0 0 0 rg 1 0 0 1 54 188 Tm (  bazel-bin/assignment1/mis -s assignment1/test_graphs/path_100) Tj ET
-BT /F1 10 Tf 0 0 0 rg 1 0 0 1 303 36 Tm (3) Tj ET
+BT /F2 17 Tf 0 g 1 0 0 1 54 727 Tm (Experiments) Tj ET
+BT 0 g 1 0 0 1 54 692 Tm /F1 11 Tf (The experiments used eight supplied graphs and four seeds. The supplied verifier checked) Tj ET
+BT 0 g 1 0 0 1 54 677 Tm /F1 11 Tf (termination, independence, and maximality in every run. Repeating each configuration in a) Tj ET
+BT 0 g 1 0 0 1 54 662 Tm /F1 11 Tf (fresh process gave the same statistics.) Tj ET
+BT /F2 10 Tf 0 g 1 0 0 1 54 620 Tm (Graph) Tj ET
+BT /F2 10.5 Tf 0 g 1 0 0 1 192 635 Tm (Seed 0) Tj ET
+0 0 0 RG 0.35 w 164 631 m 255 631 l S
+BT /F1 8.5 Tf 0 g 1 0 0 1 164 620 Tm (MIS size) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 194 620 Tm (Rounds) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 225 620 Tm (Payload) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 231 610 Tm (\(bits\)) Tj ET
+BT /F2 10.5 Tf 0 g 1 0 0 1 293 635 Tm (Seed 1) Tj ET
+0 0 0 RG 0.35 w 265 631 m 356 631 l S
+BT /F1 8.5 Tf 0 g 1 0 0 1 265 620 Tm (MIS size) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 295 620 Tm (Rounds) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 326 620 Tm (Payload) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 332 610 Tm (\(bits\)) Tj ET
+BT /F2 10.5 Tf 0 g 1 0 0 1 394 635 Tm (Seed 42) Tj ET
+0 0 0 RG 0.35 w 366 631 m 457 631 l S
+BT /F1 8.5 Tf 0 g 1 0 0 1 366 620 Tm (MIS size) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 396 620 Tm (Rounds) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 427 620 Tm (Payload) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 433 610 Tm (\(bits\)) Tj ET
+BT /F2 10.5 Tf 0 g 1 0 0 1 488 635 Tm (Seed MAX) Tj ET
+0 0 0 RG 0.35 w 467 631 m 558 631 l S
+BT /F1 8.5 Tf 0 g 1 0 0 1 467 620 Tm (MIS size) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 497 620 Tm (Rounds) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 528 620 Tm (Payload) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 534 610 Tm (\(bits\)) Tj ET
+0 0 0 RG 0.35 w 54 605 m 558 605 l S
+BT /F3 9 Tf 0 g 1 0 0 1 54 590 Tm (bipartite_20_20) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 173.2 590 Tm (20) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 209.6 590 Tm (4) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 221.0 590 Tm (77100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 274.2 590 Tm (20) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 310.6 590 Tm (4) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 322.0 590 Tm (77100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 375.2 590 Tm (20) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 411.6 590 Tm (4) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 423.0 590 Tm (77100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 476.2 590 Tm (20) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 512.6 590 Tm (4) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 524.0 590 Tm (77100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 54 573 Tm (complete_50) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 178.6 573 Tm (1) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 209.6 573 Tm (3) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 215.6 573 Tm (159299) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 279.6 573 Tm (1) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 310.6 573 Tm (3) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 316.6 573 Tm (159299) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 380.6 573 Tm (1) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 411.6 573 Tm (3) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 417.6 573 Tm (159299) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 481.6 573 Tm (1) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 512.6 573 Tm (3) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 518.6 573 Tm (159299) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 54 556 Tm (cycle_100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 173.2 556 Tm (41) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 209.6 556 Tm (5) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 221.0 556 Tm (14902) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 274.2 556 Tm (42) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 310.6 556 Tm (5) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 322.0 556 Tm (14384) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 375.2 556 Tm (40) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 411.6 556 Tm (5) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 423.0 556 Tm (14120) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 476.2 556 Tm (45) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 512.6 556 Tm (5) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 524.0 556 Tm (15820) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 54 539 Tm (edge_2) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 178.6 539 Tm (1) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 209.6 539 Tm (3) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 231.8 539 Tm (131) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 279.6 539 Tm (1) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 310.6 539 Tm (3) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 332.8 539 Tm (131) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 380.6 539 Tm (1) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 411.6 539 Tm (3) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 433.8 539 Tm (131) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 481.6 539 Tm (1) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 512.6 539 Tm (3) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 534.8 539 Tm (131) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 54 522 Tm (empty_100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 167.8 522 Tm (100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 209.6 522 Tm (2) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 242.6 522 Tm (0) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 268.8 522 Tm (100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 310.6 522 Tm (2) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 343.6 522 Tm (0) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 369.8 522 Tm (100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 411.6 522 Tm (2) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 444.6 522 Tm (0) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 470.8 522 Tm (100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 512.6 522 Tm (2) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 545.6 522 Tm (0) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 54 505 Tm (path_100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 173.2 505 Tm (41) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 209.6 505 Tm (5) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 221.0 505 Tm (14511) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 274.2 505 Tm (43) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 310.6 505 Tm (5) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 322.0 505 Tm (14319) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 375.2 505 Tm (40) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 411.6 505 Tm (5) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 423.0 505 Tm (13990) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 476.2 505 Tm (45) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 512.6 505 Tm (5) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 524.0 505 Tm (15753) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 54 488 Tm (random_100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 173.2 488 Tm (22) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 209.6 488 Tm (7) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 221.0 488 Tm (89436) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 274.2 488 Tm (24) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 310.6 488 Tm (6) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 322.0 488 Tm (81409) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 375.2 488 Tm (22) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 411.6 488 Tm (6) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 423.0 488 Tm (94583) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 476.2 488 Tm (23) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 512.6 488 Tm (6) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 524.0 488 Tm (78460) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 54 471 Tm (star_100) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 173.2 471 Tm (99) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 209.6 471 Tm (4) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 221.0 471 Tm (18559) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 274.2 471 Tm (99) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 310.6 471 Tm (4) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 322.0 471 Tm (18819) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 375.2 471 Tm (99) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 411.6 471 Tm (4) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 423.0 471 Tm (14399) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 476.2 471 Tm (99) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 512.6 471 Tm (4) Tj ET
+BT /F3 9 Tf 0 g 1 0 0 1 524.0 471 Tm (19274) Tj ET
+0 0 0 RG 0.35 w 54 459 m 558 459 l S
+BT /F1 9 Tf 0 g 1 0 0 1 54 443 Tm (Seed MAX = 18446744073709551615) Tj ET
+BT 0 g 1 0 0 1 54 420 Tm /F1 11 Tf (On graphs with edges, both the largest message and the largest per-edge payload in one) Tj ET
+BT 0 g 1 0 0 1 54 405 Tm /F1 11 Tf (direction in one round were 65 bits. On ) Tj /F3 9.5 Tf (empty_100) Tj /F1 11 Tf (, both were zero.) Tj ET
+BT /F2 12 Tf 0 g 1 0 0 1 54 378 Tm (Observations) Tj ET
+BT 0 g 1 0 0 1 54 359 Tm /F1 11 Tf (All settings finished in 2 to 7 rounds. On ) Tj /F3 9.5 Tf (empty_100) Tj /F1 11 Tf (, every vertex joined in the first) Tj ET
+BT 0 g 1 0 0 1 54 344 Tm /F1 11 Tf (resolution round and sent zero bits. On ) Tj /F3 9.5 Tf (complete_50) Tj /F1 11 Tf (, one vertex won and everyone else stopped) Tj ET
+BT 0 g 1 0 0 1 54 329 Tm /F1 11 Tf (after receiving its notification. Different seeds can produce different maximal independent) Tj ET
+BT 0 g 1 0 0 1 54 314 Tm /F1 11 Tf (sets. These graphs are too small to test the asymptotic round bound.) Tj ET
+BT /F2 12 Tf 0 g 1 0 0 1 54 287 Tm (Reproduction) Tj ET
+BT 0 g 1 0 0 1 54 268 Tm /F1 11 Tf (Run from the repository root and substitute the seed and graph from the table. The) Tj ET
+BT 0 g 1 0 0 1 54 253 Tm /F1 11 Tf (measurements used an optimized Apple Clang C++20 build on macOS ARM64 with four Parlay) Tj ET
+BT 0 g 1 0 0 1 54 238 Tm /F1 11 Tf (workers.) Tj ET
+BT /F3 9.5 Tf 0 g 1 0 0 1 68 211 Tm (bazel build //assignment1:mis) Tj ET
+BT /F3 9.5 Tf 0 g 1 0 0 1 68 197 Tm (MIS_SEED=42 MIS_MAX_ROUNDS=10000 PARLAY_NUM_THREADS=4 \\) Tj ET
+BT /F3 9.5 Tf 0 g 1 0 0 1 68 183 Tm (  bazel-bin/assignment1/mis -s assignment1/test_graphs/path_100) Tj ET
+BT /F1 10 Tf 0 g 1 0 0 1 303 36 Tm (3) Tj ET
 endstream
 endobj
 xref
@@ -169,12 +249,12 @@ xref
 0000000277 00000 n
 0000000345 00000 n
 0000000491 00000 n
-0000003376 00000 n
-0000003522 00000 n
-0000006602 00000 n
-0000006750 00000 n
+0000003524 00000 n
+0000003670 00000 n
+0000006613 00000 n
+0000006761 00000 n
 trailer
 << /Size 12 /Root 1 0 R >>
 startxref
-11732
+15301
 %%EOF
